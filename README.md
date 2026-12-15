@@ -43,7 +43,7 @@ Precision@k stayed around 0.79 for k = 1 to 5, and nDCG@k ranged from 0.886 to 0
 
 ## Poster
 
-[Project poster (PDF)](docs/poster.pdf)
+[Project poster (PDF)](poster.pdf)
 
 ## Tech stack
 
